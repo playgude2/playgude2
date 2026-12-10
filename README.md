@@ -10,6 +10,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:8B5CF6,100:38BDF8&height=260&section=header&text=Pranav%20Laygude&fontSize=64&fontColor=ffffff&fontAlignY=42&desc=Software%20Developer%20%E2%80%A2%20Decentralized%20Identity%20%E2%80%A2%20AI%20Agents&descSize=17&descAlignY=62&animation=fadeIn&stroke=38BDF8&strokeWidth=1" alt="Pranav Laygude" />
 </p>
+
  
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Open-source+contributor+%E2%80%94+Credo+%E2%80%A2+Interledger+%E2%80%A2+Verana;Security+researcher+%E2%80%94+credited+on+a+High+severity+advisory;6+merged+PRs+%E2%80%A2+8+issues+reported+across+3+ecosystems;W3C+Data+Integrity+%E2%80%A2+DIDComm+%E2%80%A2+mdoc+%E2%80%A2+Token+Status+List;Building+AI+agents%2C+voice+agents+%26+RAG+systems" alt="typing" />
